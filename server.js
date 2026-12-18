@@ -17,7 +17,7 @@ app.post('/login', (req, res) => {
   // Simulamos un usuario (en la vida real aquí validas en la base de datos)
   const usuario = {
     id: 1,
-    nombre: 'Yorman',
+    nombre: 'Kenny',
     rol: 'estudiante'
   };
 
